@@ -65,27 +65,6 @@ Designed to showcase personal projects, blog posts, and contact information.
   - `footer.php`
   - `style.css`
   - `functions.php`
-- Custom features include:
-  - Dark mode toggle
-  - Portfolio grid layout
-  - Contact form styling
-
----
-
-## Plugins Used
-
-- Contact Form 7 – Contact forms
-- WP Super Cache – Performance optimization
-- Yoast SEO – SEO optimization
-- Cloudflare plugin – Caching and SSL management
-
----
-
-## Contributing
-
-- Fork the repository, create a branch, submit a pull request
-- Ensure changes don’t break existing functionality
-- Test locally before pushing to live
 
 ---
 
@@ -100,11 +79,4 @@ Designed to showcase personal projects, blog posts, and contact information.
 
 **Corey Ervin**  
 [https://coreyervin.com](https://coreyervin.com)  
-corey@example.com
 
----
-
-## Screenshots (Optional)
-
-![Homepage](./screenshots/homepage.png)
-![Portfolio](./screenshots/portfolio.png)
