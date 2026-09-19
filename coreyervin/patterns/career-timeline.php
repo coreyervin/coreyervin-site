@@ -22,12 +22,30 @@
 				<p class="has-medium-font-size" style="font-weight:600"><?php echo esc_html__( 'PocketHealth', 'coreyervin' ); ?></p>
 				<!-- /wp:paragraph -->
 				<!-- wp:paragraph {"textColor":"secondary","fontSize":"small"} -->
+				<p class="has-secondary-color has-text-color has-small-font-size"><?php echo esc_html__( 'Director of Engineering', 'coreyervin' ); ?></p>
+				<!-- /wp:paragraph -->
+			</div>
+			<!-- /wp:group -->
+			<!-- wp:paragraph {"textColor":"secondary","fontSize":"small"} -->
+			<p class="has-secondary-color has-text-color has-small-font-size"><?php echo esc_html__( '2026 - Present', 'coreyervin' ); ?></p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:group {"style":{"spacing":{"padding":{"top":"20px","bottom":"20px"},"blockGap":"5px"},"border":{"bottom":{"color":"var:preset|color|neutral","width":"1px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+		<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--neutral);border-bottom-width:1px;padding-top:20px;padding-bottom:20px">
+			<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}},"fontSize":"medium"} -->
+				<p class="has-medium-font-size" style="font-weight:600"><?php echo esc_html__( 'PocketHealth', 'coreyervin' ); ?></p>
+				<!-- /wp:paragraph -->
+				<!-- wp:paragraph {"textColor":"secondary","fontSize":"small"} -->
 				<p class="has-secondary-color has-text-color has-small-font-size"><?php echo esc_html__( 'Engineering Manager', 'coreyervin' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
 			<!-- wp:paragraph {"textColor":"secondary","fontSize":"small"} -->
-			<p class="has-secondary-color has-text-color has-small-font-size"><?php echo esc_html__( '2024 - Present', 'coreyervin' ); ?></p>
+			<p class="has-secondary-color has-text-color has-small-font-size"><?php echo esc_html__( '2024 - 2026', 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->

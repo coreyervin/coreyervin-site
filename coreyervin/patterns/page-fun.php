@@ -37,7 +37,7 @@
 			<p class="has-secondary-color has-text-color has-medium-font-size"><?php echo esc_html__( 'Snowboarding', 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"15px"}}}} -->
-			<p style="margin-top:15px"><?php echo esc_html__( "I transitioned my skateboarding roots to the slopes in 2018 and haven't looked back. Based in Collingwood, I log 50+ days a season at Blue Mountain while traveling annually to chase powder—from Revelstoke and Steamboat to Tremblant. This season, I'm focused on expanding my park skills and dialing in bigger jumps.", 'coreyervin' ); ?></p>
+			<p style="margin-top:15px"><?php echo esc_html__( "I started snowboarding in 2018 after years of skateboarding, and it stuck. I live in Collingwood and ride 50+ days a season at Blue Mountain, plus a trip somewhere with better snow most years: Revelstoke, Steamboat, Tremblant. This season I am working on park and bigger jumps.", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -55,7 +55,7 @@
 			<p class="has-secondary-color has-text-color has-medium-font-size"><?php echo esc_html__( "On the diamond", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"15px"}}}} -->
-			<p style="margin-top:15px"><?php echo esc_html__( 'My career on the diamond began at age four, peaking with the elite Ontario Blue Jays. After stepping away due to injury, I returned to the game six years ago. I currently pitch and play middle infield in the North Dufferin Senior Men\'s League, keeping my competitive drive alive.', 'coreyervin' ); ?></p>
+			<p style="margin-top:15px"><?php echo esc_html__( "I started playing at four and made it as far as the Ontario Blue Jays before an injury ended it. I came back to the game six years ago and now pitch and play middle infield in the North Dufferin Senior Men's League.", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -87,7 +87,7 @@
 			<p class="has-secondary-color has-text-color has-medium-font-size"><?php echo esc_html__( 'Two wheels, endless trails', 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"15px"}}}} -->
-			<p style="margin-top:15px"><?php echo esc_html__( "I picked up my first gravel bike (a Canyon Grizl) in 2025 to explore the trails around Georgian Bay. I'm currently training for my first competitive race this spring: the Turas Mór.", 'coreyervin' ); ?></p>
+			<p style="margin-top:15px"><?php echo esc_html__( "I bought a gravel bike in 2025, a Canyon Grizl, to get out on the trails around Georgian Bay. I am training for my first race this spring, the Turas Mór.", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -105,7 +105,7 @@
 			<p class="has-secondary-color has-text-color has-medium-font-size"><?php echo esc_html__( "Music and mixing", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"15px"}}}} -->
-			<p style="margin-top:15px"><?php echo esc_html__( "My relationship with music has evolved from playing clarinet in competitive bands and drums in high school to digital mixing. Currently, I'm exploring the intersection of analog and digital—spinning flexible genres as a basement DJ while curating a growing library of physical media (CDs).", 'coreyervin' ); ?></p>
+			<p style="margin-top:15px"><?php echo esc_html__( "Clarinet in competitive bands, then drums in high school, now digital mixing. I DJ at home across whatever genres are working that week, and I keep buying CDs, which I am told is unusual.", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -137,7 +137,7 @@
 			<p class="has-secondary-color has-text-color has-medium-font-size"><?php echo esc_html__( 'Self-hosted infrastructure', 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"15px"}}}} -->
-			<p style="margin-top:15px"><?php echo esc_html__( 'I am actively architecting a self-hosted environment running on Proxmox. My current infrastructure handles a dedicated media stack (Plex + NAS) and network-wide ad blocking via Pi-hole. This lab serves as my sandbox for experimenting with virtualization, networking, and system administration.', 'coreyervin' ); ?></p>
+			<p style="margin-top:15px"><?php echo esc_html__( "I run a self-hosted setup on Proxmox: a media stack with Plex and a NAS, and Pi-hole for network-wide ad blocking. It is mostly an excuse to break virtualization and networking things somewhere nobody is paging me about it.", 'coreyervin' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

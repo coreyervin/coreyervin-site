@@ -1,82 +1,113 @@
 # Corey Ervin Personal Site
 
-A personal WordPress website built using a custom theme based on [Frost](https://frostwp.com).  
-Designed to showcase personal projects, blog posts, and contact information.
+Personal WordPress site — a custom block theme based on [Frost](https://frostwp.com).
 
-**Live Site:** [https://coreyervin.com](https://coreyervin.com)
+**Live:** [coreyervin.com](https://coreyervin.com) · **Local:** http://coreyervin.local
 
 ---
 
-## Features
+## This repo is the working directory
 
-- Custom WordPress theme based on Frost
-- Responsive design (desktop, tablet, mobile)
-- Fast performance and optimized for SEO
-- Integration with Cloudflare for caching and SSL
-- Custom blog, portfolio, and contact pages
-- Dark mode toggle
-- Portfolio grid layout
-- Contact form styling
+There is one place to work: this repo. The Local by Flywheel install
+(`~/Local Sites/coreyervin`) owns WordPress core, the plugins and `wp-config.php`,
+and it reaches into this repo by symlink for the two things that are actually
+yours:
+
+```
+~/Code/coreyervin-site/            <- edit here, push here
+├── coreyervin/                    <- the theme      ──┐
+├── uploads/                       <- media library  ──┤ symlinked into Local
+├── context/                       <- source copy / research
+├── bin/                           <- helper scripts
+└── README.md
+                                                       │
+~/Local Sites/coreyervin/app/public/wp-content/        │
+├── themes/coreyervin  ─────────────────────────────────┘
+└── uploads            ─────────────────────────────────┘
+```
+
+Edit a theme file here and reload http://coreyervin.local — no copying, no sync step.
+
+### Reconnecting the link
+
+After a fresh clone, or if Local ever recreates the site:
+
+```bash
+./bin/link-local.sh
+```
+
+Safe to re-run. It moves any real directory it finds out of the way first.
+
+---
+
+## Everyday commands
+
+```bash
+./bin/wp option get home          # wp-cli against the Local site, from anywhere in the repo
+./bin/wp post list --post_type=page
+./bin/db-dump.sh                  # snapshot the DB to ./db/  (gitignored — see below)
+source bin/local-env.sh           # put Local's php / mysql / wp on your PATH
+```
+
+Local's site id is `YT8iV88fW`; `bin/local-env.sh` holds the paths and is the one
+place to update if Local's PHP or MySQL version changes.
+
+---
+
+## What is and isn't tracked
+
+Tracked: the theme, the uploads directory, the context docs, these scripts.
+
+**Not tracked, deliberately: the database.** `./db/` and `*.sql` are gitignored.
+A WordPress dump contains `wp_users` password hashes, email addresses and auth
+salts, and **this repo is public**. `bin/db-dump.sh` writes there for local
+snapshots only. Never commit its output.
+
+Also untracked: WordPress core, plugins, and `wp-config.php` — Local owns those.
+
+---
+
+## Where the page copy lives
+
+Most pages render from theme files, so editing the file changes the page. **Home
+is the exception:** `page_on_front` is page ID 7 and there is no `front-page.html`,
+so WordPress falls back to `templates/page.html`, which renders `wp:post-content`
+— the content stored in the database.
+
+| Page | Source | To change it |
+|---|---|---|
+| Home | Database, page ID 7 | WP editor, or `./bin/wp post get 7 --field=content` |
+| About | `patterns/page-about.php` | Edit the file |
+| Work | `patterns/page-work.php` | Edit the file |
+| Fun | `patterns/page-fun.php` | Edit the file |
+| Home hero / timeline / highlights | `patterns/hero-portfolio.php`, `career-timeline.php`, `projects-grid.php` | Edit the file **and** update page 7 — they must be kept in sync |
+| Writing header | `templates/home.html`, `templates/archive.html` | Edit the file |
+| 404 | `patterns/404.php` | Edit the file |
+
+The Home patterns and page 7 hold the same markup in two places. Change one,
+change the other.
+
+---
+
+## Deploying
+
+`main` is production. Commit, push, then pull on SiteGround to update the live
+site. The theme deploys from `coreyervin/`; uploads and the database do not
+deploy from here.
 
 ---
 
 ## Requirements
 
-- WordPress 6.x or later
-- PHP 8.0+
-- MySQL 5.7+ or MariaDB 10.3+
-- SiteGround hosting recommended
-- Optional: Cloudflare for SSL, caching, and CDN
-
----
-
-## Installation / Setup
-
-1. Upload theme folder to `wp-content/themes/your-theme-name`
-2. Activate theme in WordPress Admin
-3. Import sample content (optional)
-4. Configure menus, widgets, and homepage settings
-5. Ensure SSL is enabled (Cloudflare or SiteGround Let’s Encrypt)
-6. Clear caches after making changes
-
-### Local Development (Optional)
-
-- Set up a local WordPress environment using Local by Flywheel, XAMPP, or Docker
-- Copy your theme folder locally
-- Test changes locally before deploying to the live site
-
----
-
-## Git Workflow
-
-- Branch `main` is production
-- Commit changes with clear messages
-- Push to remote repository
-- Pull on SiteGround server to update live site
-- Recommended: create feature branches for new development
-
----
-
-## Theme Customizations
-
-- Forked from Frost
-- Modified templates and files:
-  - `header.php`
-  - `footer.php`
-  - `style.css`
-  - `functions.php`
+WordPress 6.x+, PHP 8.0+ (Local runs 8.2), MySQL 5.7+ / MariaDB 10.3+.
+Hosted on SiteGround, fronted by Cloudflare for SSL and caching.
 
 ---
 
 ## License
 
-- Frost theme (original): GPL-licensed
-- Custom modifications: MIT License (or GPL if preferred)
+Frost theme (original): GPL. Custom modifications: MIT.
 
----
+## Author
 
-## Contact / Author
-
-**Corey Ervin**  
-[https://coreyervin.com](https://coreyervin.com)  
-
+Corey Ervin — [coreyervin.com](https://coreyervin.com)

@@ -69,7 +69,7 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"25px","bottom":"25px","left":"25px","right":"25px"},"blockGap":"10px"},"border":{"width":"1px","color":"#e5e5e5","radius":"5px"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group has-border-color" style="border-color:#e5e5e5;border-width:1px;border-radius:5px;padding-top:25px;padding-right:25px;padding-bottom:25px;padding-left:25px">
 				<!-- wp:heading {"level":3,"fontSize":"medium"} -->
-				<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( '2M+ Patients Served', 'coreyervin' ); ?></h3>
+				<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( '3M+ Patients Served', 'coreyervin' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"},"fontSize":"small"} -->
 				<div class="wp-block-group has-small-font-size">
@@ -77,7 +77,7 @@
 					<p class="has-secondary-color has-text-color"><?php echo esc_html__( 'North America', 'coreyervin' ); ?></p>
 					<!-- /wp:paragraph -->
 					<!-- wp:paragraph {"textColor":"secondary"} -->
-					<p class="has-secondary-color has-text-color"><?php echo esc_html__( '800+ hospitals', 'coreyervin' ); ?></p>
+					<p class="has-secondary-color has-text-color"><?php echo esc_html__( '900+ hospitals & clinics', 'coreyervin' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
@@ -91,15 +91,15 @@
 			<!-- wp:group {"style":{"spacing":{"padding":{"top":"25px","bottom":"25px","left":"25px","right":"25px"},"blockGap":"10px"},"border":{"width":"1px","color":"#e5e5e5","radius":"5px"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group has-border-color" style="border-color:#e5e5e5;border-width:1px;border-radius:5px;padding-top:25px;padding-right:25px;padding-bottom:25px;padding-left:25px">
 				<!-- wp:heading {"level":3,"fontSize":"medium"} -->
-				<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'Starter Company Grant', 'coreyervin' ); ?></h3>
+				<h3 class="wp-block-heading has-medium-font-size"><?php echo esc_html__( 'AI-Native Engineering', 'coreyervin' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"},"fontSize":"small"} -->
 				<div class="wp-block-group has-small-font-size">
 					<!-- wp:paragraph {"textColor":"secondary"} -->
-					<p class="has-secondary-color has-text-color"><?php echo esc_html__( 'Ontario', 'coreyervin' ); ?></p>
+					<p class="has-secondary-color has-text-color"><?php echo esc_html__( 'PocketHealth', 'coreyervin' ); ?></p>
 					<!-- /wp:paragraph -->
 					<!-- wp:paragraph {"textColor":"secondary"} -->
-					<p class="has-secondary-color has-text-color"><?php echo esc_html__( '2018', 'coreyervin' ); ?></p>
+					<p class="has-secondary-color has-text-color"><?php echo esc_html__( 'Agent tooling in daily use', 'coreyervin' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
