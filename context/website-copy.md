@@ -3,6 +3,10 @@
 September 2026, for the Director relaunch. Voice matched to the LinkedIn profile
 in this folder: plain, first person, short sentences, no marketing register.
 
+**Updated November 2026** to match the rewritten LinkedIn profile: new About and Work copy,
+tab title "Corey Ervin - Director of Engineering", homepage meta description, and real hyphens
+site-wide (see `mu-plugins/site-meta.php`). Home and Fun copy unchanged.
+
 ---
 
 ## IMPORTANT: two different places the copy lives
@@ -39,6 +43,12 @@ they match, but they are only the source you would insert from.
 # HOME PAGE
 
 *Paste this one into WordPress by hand.*
+
+## Tab title and meta description
+
+**Tab title:** Corey Ervin - Director of Engineering (tagline "Director of Engineering")
+
+**Meta description:** Corey Ervin, Director of Engineering at PocketHealth. I lead the products that help patients access their medical imaging and move imaging studies between hospitals and clinics.
 
 ## Hero
 
@@ -86,17 +96,19 @@ FIVE Studios, so nothing is lost.
 
 Hey, I'm Corey.
 
-I'm Director of Engineering at PocketHealth in Toronto. I own the products that get patients their medical images, move imaging studies between hospitals and clinics, and pull outside records in automatically. Two engineering squads report into me, covering the on-prem software that runs inside hospitals and the cloud services behind it.
+I'm Director of Engineering at PocketHealth in Toronto. I lead the products that help patients access their medical imaging and move imaging studies between hospitals and clinics.
 
-The work is medical imaging interoperability: software inside hospital networks talking to imaging archives and radiology systems from a dozen vendors, plus the cloud services that fleet talks to. There are standards for this, DICOM and HL7, and they are older than the web. They work. The catch is that every vendor reads them a little differently. When it works, a patient opens their scan on their phone, and the next clinic already has the study before the appointment. That runs across 900+ hospitals and clinics and 3 million patients. We instrument all of it into Datadog, because you cannot attach a debugger to a hospital.
+Most people still get a copy of their MRI by calling a records department and picking up a CD. We deliver it to their phone instead, and send it to their next provider before the appointment. We're now in over 900 hospitals and clinics, and when a transfer is slow, someone is waiting on a diagnosis.
 
-Leadership at PocketHealth are player-coaches. Managers and directors still write code, still review, still own a piece of the system. I started here as a software engineer 8 years ago and never stopped shipping. This year I have merged more code than in any year since I joined, while running the biggest org I have run. That is down to the agent tooling we write and now run the team on: sprint planning, code review, release notes, stakeholder decks, guided production troubleshooting. It lives in a shared repo everyone installs from, and it gets sharper every week because people bring back what worked. Getting real output out of these tools is a skill, and we treat it like one. The point is reach. There is far more worth building here than a team our size could otherwise get to.
+A big part of the challenge is that much of our software runs inside hospital networks we never have direct access to. Every site is configured differently and every imaging vendor interprets the standards in its own way. Making that reliable at scale is a problem most engineers never get to work on.
 
-Before healthcare tech, I spent 6+ years at Apple as a Genius. That is where I learned to explain hard technical things to people who did not ask for them.
+I joined PocketHealth eight years ago as a software engineer, then led our technical services and provider engineering teams before stepping into the Director role. I still build every week, and I don't plan to stop. Before that, I spent over six years at Apple, mostly at the Genius Bar, where I first saw what strong people leadership looks like.
 
-I studied Computer Science at the University of Toronto, with minors in Applied Statistics and Philosophy.
+I believe agentic workflows are the future of software engineering, and AI drives almost everything I do, from writing code to hiring and team planning. It's let us build things that never would have made sense for a team our size, and more importantly, actually finish them. We get work into production, then measure whether it's solving the problem for patients and providers.
 
-When I'm not working, you'll find me snowboarding, at a baseball game, cycling, or discovering new music.
+What I care about most is the outcome. What we build reaches people during some of the most stressful moments of their lives, so whether it actually works for them matters a lot more than how clever the solution is.
+
+I studied Computer Science at the University of Toronto, with minors in Applied Statistics and Philosophy. Outside of work, you'll find me snowboarding, playing baseball, out on my gravel bike, or digging through new music.
 
 **Connect block** — unchanged: LinkedIn, GitHub, Instagram, Email, Download Resume.
 
@@ -106,37 +118,42 @@ When I'm not working, you'll find me snowboarding, at a baseball game, cycling, 
 
 **Heading:** Work
 
-**Intro:** Eight years building healthcare technology at PocketHealth, from writing the code to owning the product line. Plus a background in consumer tech at Apple.
+**Intro:** Eight years building healthcare technology at PocketHealth, from writing the code to leading engineering. Before that, consumer tech at Apple.
 
 ## Experience
 
-### PocketHealth — Director of Engineering — Sep 2026 – Present
+### PocketHealth - Director of Engineering - Sep 2026 - Present
 
-Own engineering for PocketHealth's image exchange business: getting patients their imaging records, moving studies between providers, and pulling in records from outside hospitals automatically. Two squads, including an engineering manager who reports to me, spanning software installed inside 900+ hospitals and clinics, the cloud services it talks to, and the web apps providers and patients use. Accountable for roadmap, quarterly planning, hiring, reliability, on-call, the engineering relationship with our hospital and enterprise customers, and for bringing the two squads together into one engineering group.
+I lead engineering for PocketHealth's image exchange business: patient access to imaging records, provider-to-provider study transfers, and automated record retrieval from outside hospitals.
 
-### PocketHealth — Engineering Manager — Jan 2024 – Sep 2026
+Two squads, responsible for everything from the software running inside 900+ hospitals and clinics to the cloud services and web apps behind it. I own the roadmap, quarterly planning, hiring, reliability and on-call, and I'm the engineering lead for our hospital and enterprise customers.
 
-Ran the provider engineering team and everything it owns: the gateway software installed inside hospitals, the HL7 engine that reads their messages, and the cloud services that get records to patients, move studies between providers, and pull in outside records automatically. Rebuilt and hired the team, and set how it works. Reworked how the gateway discovers new studies at a hospital, sharply increasing the share of records that reach patients the same day on our largest revenue line. Led a 14-month observability program across six services: OpenTelemetry end to end into Datadog, dashboards version-controlled next to the code, patient data kept out of all of it. It is how the team debugs hospital-side failures today. Ran a long modernization of the gateway, a .NET Framework codebase years into production: feature modules with clear boundaries, one 80-branch startup conditional broken into per-integration modules, the DICOM layer pulled into its own library, and the DICOM library swapped under the whole fleet behind flags before deleting the old one. All incremental, all shipped live to sites we do not control, because you cannot hotfix 900 hospitals.
+### PocketHealth - Engineering Manager - Jan 2024 - Sep 2026
 
-### PocketHealth — Manager, Technical Services — Dec 2020 – Jan 2024
+Led the provider engineering team, owning the gateway software inside hospitals, our HL7 engine, and the cloud services behind them. Rebuilt and hired the team and moved it to an AI-first way of working.
+- Modernized the gateway onto .NET 10 and a new DICOM stack, incrementally and without disrupting sites
+- Reworked how the gateway discovers new studies, significantly increasing same-day record delivery to patients
+- Rolled out OpenTelemetry and Datadog across all software running in hospitals
 
-Led the team that got PocketHealth working inside hospital networks: integrations, deployments, and the support behind both. 10+ people. We built and deployed 500+ interfaces to hospital imaging and radiology systems, across InteleRad, Sectra, Agfa, Syngo, and most of the rest of the market. Each one is a hospital with its own archive, its own radiology system, and its own rules about what is allowed to leave the building. By the end we were moving records for 1.2 million patients across 600+ healthcare organizations.
+### PocketHealth - Manager, Technical Services - Dec 2020 - Jan 2024
 
-### PocketHealth — Software Engineer — Apr 2018 – Dec 2020
+Led a team of 10+ responsible for integrating PocketHealth into hospital networks. We built 500+ interfaces into imaging and radiology systems including InteleRad, Sectra, Agfa, Epic and Cerner, growing to 1.2M patients across 600+ healthcare organizations.
 
-Wrote the software that runs inside hospitals and gets imaging out: pulling scans from the imaging archive, pulling reports from the radiology system, and matching both to the right patient. C#, .NET and Angular. This is where I learned that software running in someone else's building fails in ways you cannot reproduce at your desk.
+### PocketHealth - Software Engineer - Apr 2018 - Dec 2020
 
-### FIVE Studios — Co-Founder & Software Engineer — Jan 2018 – Jan 2022
+Built the software that runs inside hospitals to retrieve imaging: pulling studies from PACS, reports from RIS, and matching both to the right patient. C#, .NET and Angular.
 
-A small web studio I ran on the side. E-commerce and event booking for small businesses, mostly. Won Ontario's Starter Company PLUS grant in 2018. Good training in scoping work honestly, because there was nobody else to hand it to.
+### FIVE Studios - Co-Founder & Software Engineer - Jan 2018 - Jan 2022
 
-### Apple — Genius & Specialist — Aug 2011 – Feb 2018
+Co-founded a small web studio building e-commerce and event booking sites for small businesses. Awarded Mississauga's Starter Company PLUS grant in 2018.
 
-Six years at Apple, most of it behind the Genius Bar. Back-to-back appointments, a fixed window to diagnose each one, and someone standing on the other side of the counter who was usually having a bad day about it. Apple trains the human half of that as hard as the technical half: work out what is actually wrong, be right, then explain it to a stressed person who did not ask for the detail. I still use it every week, in incident reviews, exec updates, and most of the hard conversations I have as a manager. Apple Certified Mac and iOS Technician.
+### Apple - Genius & Specialist - Aug 2011 - Feb 2018
 
-### Geek Squad — Computer Technician — Sep 2009 – Apr 2011
+Started in retail sales, then moved to the Genius Bar, diagnosing and repairing Mac and iOS devices, often for customers under real stress. Apple retail had some of the strongest people leaders I've worked with, and their approach to coaching, feedback and empathy shaped how I manage today. Apple Certified Mac and iOS Technician.
 
-Where the diagnosing started. CompTIA A+.
+### Geek Squad - Computer Technician - Sep 2009 - Apr 2011
+
+Computer repair and diagnostics. CompTIA A+ certified.
 
 ## Education
 

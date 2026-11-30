@@ -6,6 +6,7 @@
 # Creates:
 #   $WP_ROOT/wp-content/themes/coreyervin -> <repo>/coreyervin
 #   $WP_ROOT/wp-content/uploads           -> <repo>/uploads
+#   $WP_ROOT/wp-content/mu-plugins/site-meta.php -> <repo>/mu-plugins/site-meta.php
 set -euo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$REPO/bin/local-env.sh"
@@ -27,4 +28,6 @@ link() {
 echo "Linking repo into Local site at $WP_ROOT"
 link "$REPO/coreyervin" "$WP_ROOT/wp-content/themes/coreyervin"
 link "$REPO/uploads"    "$WP_ROOT/wp-content/uploads"
+mkdir -p "$WP_ROOT/wp-content/mu-plugins"
+link "$REPO/mu-plugins/site-meta.php" "$WP_ROOT/wp-content/mu-plugins/site-meta.php"
 echo "Done. Visit $SITE_URL"

@@ -17,6 +17,7 @@ yours:
 ~/Code/coreyervin-site/            <- edit here, push here
 ├── coreyervin/                    <- the theme      ──┐
 ├── uploads/                       <- media library  ──┤ symlinked into Local
+├── mu-plugins/site-meta.php       <- tab title, meta description, real hyphens ──┤
 ├── context/                       <- source copy / research
 ├── bin/                           <- helper scripts
 └── README.md
@@ -56,7 +57,12 @@ place to update if Local's PHP or MySQL version changes.
 
 ## What is and isn't tracked
 
-Tracked: the theme, the uploads directory, the context docs, these scripts.
+Tracked: the theme, the uploads directory, `mu-plugins/site-meta.php`, the context docs, these scripts.
+
+`mu-plugins/site-meta.php` is a must-use plugin, kept out of the theme on purpose: it sets the tab title
+separator to a plain hyphen, adds the homepage meta description, and turns off `wptexturize` so text shows
+exactly as written (no automatic en dashes or curly quotes). The tab title's "Director of Engineering" is
+the site tagline, stored in the database.
 
 **Not tracked, deliberately: the database.** `./db/` and `*.sql` are gitignored.
 A WordPress dump contains `wp_users` password hashes, email addresses and auth
@@ -91,16 +97,16 @@ change the other.
 
 ## Deploying
 
-`main` is production. Commit, push, then pull on SiteGround to update the live
-site. The theme deploys from `coreyervin/`; uploads and the database do not
-deploy from here.
+`main` mirrors production. The site is self-hosted (moved off SiteGround in November 2026), and deploys
+are manual: changed files in `coreyervin/` and `mu-plugins/` are copied to the server, then committed here
+so the repo stays current. Uploads and the database do not deploy from here.
 
 ---
 
 ## Requirements
 
 WordPress 6.x+, PHP 8.0+ (Local runs 8.2), MySQL 5.7+ / MariaDB 10.3+.
-Hosted on SiteGround, fronted by Cloudflare for SSL and caching.
+Self-hosted, fronted by Cloudflare.
 
 ---
 

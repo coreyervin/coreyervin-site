@@ -19,6 +19,6 @@ node_modules/
 # WordPress core, plugins and config are NOT part of this repo.
 # Local by Flywheel owns them at:
 #   ~/Local Sites/coreyervin/app/public
-# Only the theme (coreyervin/) and media (uploads/) are tracked here and
-# symlinked into that install by bin/link-local.sh.
+# Only the theme (coreyervin/), media (uploads/) and mu-plugins/site-meta.php are
+# tracked here and symlinked into that install by bin/link-local.sh.
 wp-config.php
